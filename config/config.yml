@@ -1,0 +1,43 @@
+# Market and Symbol Configuration
+market:
+  symbols:
+    - BTC/USDT
+  timeframes:
+    - 15m
+    - 1h
+
+# Risk Management Configuration
+risk:
+  risk_per_trade: 0.01 # 1% of equity
+  atr_multiplier_stop: 2.0
+  daily_drawdown_limit: 0.05 # 5%
+  max_leverage: 10.0
+
+# Strategy Configuration
+strategies:
+  trend_following:
+    enabled: true
+    weight: 0.4
+  mean_reversion:
+    enabled: true
+    weight: 0.3
+  breakout:
+    enabled: true
+    weight: 0.3
+
+# Backtester Configuration
+backtester:
+  fees:
+    maker: 0.0002
+    taker: 0.0004
+  slippage_model: "default"
+  spread: 0.0001 # For Forex
+
+# Filters Configuration
+filters:
+  regime_detection:
+    enabled: true
+  news_filter:
+    enabled: false
+  funding_basis_filter:
+    enabled: true
